@@ -1,0 +1,4 @@
+eksperimen,perubahan,pretrained,mAP50,mAP50-95,precision,recall,inferensi_ms,waktu_latih_menit,imgsz,bobot
+E1_pretrained,-,True,0.995,0.99,0.9956,1.0,9.43,4.84,480,/home/prhayogo/Documents/transfer_learning/hasil_praktik/E1_pretrained/weights/best.pt
+E2_scratch,-,False,0.8137,0.3391,0.6908,0.7457,9.08,4.43,480,/home/prhayogo/Documents/transfer_learning/hasil_praktik/E2_scratch/weights/best.pt
+E3_tuning,imgsz=640,True,0.995,0.9812,0.9947,1.0,16.69,8.36,640,/home/prhayogo/Documents/transfer_learning/hasil_praktik/E3_tuning/weights/best.pt

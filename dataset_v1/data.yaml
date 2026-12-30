@@ -1,0 +1,8 @@
+path: /home/prhayogo/Documents/transfer_learning/dataset_v1
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: box_cokelat
+  1: box_merah
+  2: trash

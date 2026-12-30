@@ -1,0 +1,17 @@
+==============================================================================
+  PRAKTIK TERPADU MINGGU 4-7 - RET503
+==============================================================================
+  NIM / Nama    : 4222401016 / Prhayogo
+  Waktu         : 07-12-2026 15:25:53
+  Komputer/user : prhayogo-ASUS-TUF-Gaming-A15-FA506NFR-FA506NFR / prhayogo
+  Dataset       : dataset_v1  (sidik jari label: 5E8B5056746D)
+  Pengaturan    : model yolo26n, epochs 10, imgsz 480, batch 8
+==============================================================================
+  Eksperimen     Perubahan        mAP50  mAP50-95      P      R     ms   menit
+  E1_pretrained  -                0.995     0.990  0.996  1.000    9.4     4.8
+  E2_scratch     -                0.814     0.339  0.691  0.746    9.1     4.4
+  E3_tuning      imgsz=640        0.995     0.981  0.995  1.000   16.7     8.4
+==============================================================================
+  Model terpilih (mAP50-95 val tertinggi): E1_pretrained
+  Hasil di data TEST (sekali saja)       : mAP50 0.995 | mAP50-95 0.995
+==============================================================================
